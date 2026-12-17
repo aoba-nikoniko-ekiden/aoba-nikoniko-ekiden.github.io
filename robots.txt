@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aoba-nikoniko-ekiden.github.io/sitemap.xml
